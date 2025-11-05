@@ -18,4 +18,37 @@ public class Enseignant extends Utilisateur{
 		
 	}
 
+
+	public Long getIdEnseignant() {
+		return IdEnseignant;
+	}
+
+
+	public void setIdEnseignant(Long idEnseignant) {
+		IdEnseignant = idEnseignant;
+	}
+
+
+	public String getMatiere() {
+		return Matiere;
+	}
+
+
+	public void setMatiere(String matiere) {
+		Matiere = matiere;
+	}
+
+
+	public Date getDateNaiss() {
+		return DateNaiss;
+	}
+
+
+	public void setDateNaiss(Date dateNaiss) {
+		DateNaiss = dateNaiss;
+	}
+	public void a() {
+		
+	}
+
 }

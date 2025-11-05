@@ -19,6 +19,36 @@ public class Etudiant extends Utilisateur {
 		this.DateInscrit=DateInscrit;
 		
 	}
+
+
+	public Long getIdEtudiant() {
+		return IdEtudiant;
+	}
+
+
+	public void setIdEtudiant(Long idEtudiant) {
+		IdEtudiant = idEtudiant;
+	}
+
+
+	public String getNiveau() {
+		return Niveau;
+	}
+
+
+	public void setNiveau(String niveau) {
+		Niveau = niveau;
+	}
+
+
+	public Date getDateInscrit() {
+		return DateInscrit;
+	}
+
+
+	public void setDateInscrit(Date dateInscrit) {
+		DateInscrit = dateInscrit;
+	}
 	
 }
 	
