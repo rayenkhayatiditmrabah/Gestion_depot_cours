@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns="http://javafx.com/javafx/8" 
+          xmlns:fx="http://javafx.com/fxml/1"
+          fx:controller="controllers.RegisterEtudiantController"
+          alignment="CENTER" hgap="15" vgap="12">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Prénom :" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="txtFirstName" promptText="Entrer le prénom"
+               GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Nom :" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="txtLastName" promptText="Entrer le nom"
+               GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Email :" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="txtEmail" promptText="exemple@mail.com"
+               GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <Label text="Mot de passe :" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <PasswordField fx:id="txtPassword" promptText="********"
+                   GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <Label text="Niveau :" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+    <ComboBox fx:id="comboNiveau"
+              GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <Button text="S'inscrire"
+            fx:id="btnRegister"
+            onAction="#handleRegister"
+            GridPane.rowIndex="5" GridPane.columnIndex="1"
+            GridPane.halignment="CENTER"/>
+</GridPane>

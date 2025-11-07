@@ -9,9 +9,9 @@ public class Main {
 		Connection conn = Connexion.getConnecton();
 
         if (conn != null) {
-            System.out.println("✅ Connexion au serveur MySQL réussie !");
+            System.out.println("Connexion au serveur MySQL réussie !");
         } else {
-            System.out.println("❌ Impossible de se connecter à MySQL.");
+            System.out.println("Impossible de se connecter à MySQL.");
         }
 		
 		
