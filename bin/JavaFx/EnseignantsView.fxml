@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Controllers.Acceuil.EnseignantsController"
+      spacing="10"
+      style="-fx-padding: 10;">
+
+    <Label text="Liste des Enseignants" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="tableEnseignants" prefHeight="500">
+        <columns>
+            <TableColumn fx:id="colNom" text="Nom" prefWidth="150"/>
+            <TableColumn fx:id="colPrenom" text="Prénom" prefWidth="150"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="250"/>
+            <TableColumn fx:id="colMatiere" text="Matière" prefWidth="150"/>
+        </columns>
+    </TableView>
+</VBox>

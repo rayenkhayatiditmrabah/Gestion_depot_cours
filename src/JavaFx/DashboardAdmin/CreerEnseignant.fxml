@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controllers.Acceuil.Admin.CreerEnseignantController">
+
+    <Label text="Créer un Enseignant" style="-fx-font-size: 18px;" />
+
+    <TextField fx:id="firstNameField" promptText="Prénom" />
+    <TextField fx:id="lastNameField" promptText="Nom" />
+    <TextField fx:id="emailField" promptText="Email" />
+
+    <TextField fx:id="specialiteField" promptText="Spécialité" />
+    <TextField fx:id="departementField" promptText="Département" />
+    <TextField fx:id="experienceField" promptText="Expérience (années)" />
+
+    <Button text="Créer Enseignant"
+            onAction="#creerEnseignant" />
+</VBox>

@@ -3,12 +3,12 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<VBox fx:controller="Controllers.LoginEtudiant"
+<VBox fx:controller="Controllers.Register.RegisterEtudiantController"
       maxHeight="-Infinity" maxWidth="-Infinity"
       minHeight="-Infinity" minWidth="-Infinity"
       prefHeight="400.0" prefWidth="364.0"
       spacing="15" style="-fx-padding: 30;"
-      xmlns="http://javafx.com/javafx/25"
+      xmlns="http://javafx.com/javafx/21"
       xmlns:fx="http://javafx.com/fxml/1">
       
     <children>
@@ -25,9 +25,17 @@
         <PasswordField fx:id="passwordField" promptText="Entrez votre mot de passe" />
         
         <Label fx:id="messageLabel" text="" />
-        
-        <Button alignment="CENTER" contentDisplay="CENTER"
-                mnemonicParsing="false" text="Login" onAction="#login" 
-                style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+         <Button alignment="CENTER" contentDisplay="CENTER"
+                mnemonicParsing="false" text="Login" onAction="#onRegister"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white; 
+                       -fx-pref-width: 200; -fx-pref-height: 40; 
+                       -fx-font-size: 14px;"/>
+
+        <!-- Zone pour inscription si pas de compte -->
+       <HBox alignment="CENTER" spacing="5">
+    <Label text="Vous n'avez pas de compte ?" style="-fx-text-fill: #555555; -fx-font-size: 12px;"/>
+    <Hyperlink text="Inscrivez-vous ici" onAction="#openRegisterPage"/>
+
+</HBox>
     </children>
 </VBox>

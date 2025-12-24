@@ -9,6 +9,10 @@ public class Utilisateur {
 
 	private String Role;
 	private Boolean Actif;
+	
+	
+	
+	
 
 	
 	
@@ -21,6 +25,16 @@ public class Utilisateur {
 		this.Actif=Actif;
 		
 	}
+	
+	public Utilisateur(Long id,
+            String firstName,
+            String lastName,
+            String email) {
+this.Id = id;
+this.FirstName = firstName;
+this.LastName = lastName;
+this.Email = email;
+}
 	
 	public Long getId() {
 		return Id;

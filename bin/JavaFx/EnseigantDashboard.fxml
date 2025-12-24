@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane fx:controller="Controllers.Acceuil.EnseignantDashboardController"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            prefWidth="1100" prefHeight="650"
+            stylesheets="@style/style.css">
+
+    <!-- SIDEBAR ENSEIGNANT -->
+    <left>
+        <VBox fx:id="sidebar" styleClass="sidebar">
+
+            <Label text="👨‍🏫 Dashboard Enseignant" styleClass="logo"/>
+
+            <VBox styleClass="menu">
+
+                <HBox styleClass="menu-item" onMouseClicked="#showGestionCours">
+                    <Label text="📚"/>
+                    <Label text="Gestion des cours"/>
+                </HBox>
+
+                <HBox styleClass="menu-item" onMouseClicked="#showGestionEspacesRemise">
+                    <Label text="🗂️"/>
+                    <Label text="Gestion des espaces de remise"/>
+                </HBox>
+
+                <HBox styleClass="menu-item" onMouseClicked="#showConsultationRemises">
+                    <Label text="📝"/>
+                    <Label text="Consultation des remises"/>
+                </HBox>
+
+                <HBox styleClass="menu-item" onMouseClicked="#showMessagerie">
+                    <Label text="💬"/>
+                    <Label text="Messagerie"/>
+                </HBox>
+
+                <HBox styleClass="menu-item" onMouseClicked="#showProfil">
+                    <Label text="⚙️"/>
+                    <Label text="Profil"/>
+                </HBox>
+
+                <HBox styleClass="menu-item" onMouseClicked="#deconnexion">
+                    <Label text="🚪"/>
+                    <Label text="Déconnexion"/>
+                </HBox>
+
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- CONTENU À DROITE -->
+    <center>
+        <StackPane fx:id="contentPane" styleClass="content"/>
+    </center>
+
+</BorderPane>

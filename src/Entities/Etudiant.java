@@ -5,51 +5,26 @@ import java.util.Date;
 public class Etudiant extends Utilisateur {
 	
 	
-	private Long IdEtudiant;
-	private String Niveau;
-	private Date DateInscrit;
-
+	 private Long idEtudiant;
+	    private String niveau;
+	    private Date dateInscription;
 	
-	public Etudiant(Long id, String FirstName, String LastName, String Email, String Password, String Role, Boolean Actif,
-            Long IdEtudiant, String Niveau, Date DateInscrit ) {
-		super(id,FirstName,LastName,Email,Password,Actif);
-        super.setRole("Etudiant");
-		this.IdEtudiant=IdEtudiant;
-		this.Niveau=Niveau;
-		this.DateInscrit=DateInscrit;
-		
-	}
+	    public Etudiant(Long id, String firstName, String lastName, String email, String password, Boolean actif,
+                Long idEtudiant, String niveau, Date dateInscription) {
+    super(id, firstName, lastName, email, password, actif);
+    super.setRole("Etudiant"); // Définit le rôle après
+    this.idEtudiant = idEtudiant;
+    this.niveau = niveau;
+    this.dateInscription = dateInscription;
+}
 
-
-	public Long getIdEtudiant() {
-		return IdEtudiant;
-	}
-
-
-	public void setIdEtudiant(Long idEtudiant) {
-		IdEtudiant = idEtudiant;
-	}
-
-
-	public String getNiveau() {
-		return Niveau;
-	}
-
-
-	public void setNiveau(String niveau) {
-		Niveau = niveau;
-	}
-
-
-	public Date getDateInscrit() {
-		return DateInscrit;
-	}
-
-
-	public void setDateInscrit(Date dateInscrit) {
-		DateInscrit = dateInscrit;
-	}
-	
+// Getters et Setters
+public Long getIdEtudiant() { return idEtudiant; }
+public void setIdEtudiant(Long idEtudiant) { this.idEtudiant = idEtudiant; }
+public String getNiveau() { return niveau; }
+public void setNiveau(String niveau) { this.niveau = niveau; }
+public Date getDateInscription() { return dateInscription; }
+public void setDateInscription(Date dateInscription) { this.dateInscription = dateInscription; }
 }
 	
 

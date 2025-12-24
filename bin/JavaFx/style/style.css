@@ -1,0 +1,79 @@
+/* ===============================
+   GLOBAL
+================================ */
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "Arial";
+}
+
+/* ===============================
+   SIDEBAR (ROUGE)
+================================ */
+.sidebar {
+    -fx-background-color: #7f1d1d;      /* rouge foncé */
+    -fx-pref-width: 420;
+    -fx-min-width: 420;
+    -fx-max-width: 420;
+    -fx-padding: 45 30;
+    -fx-spacing: 35;
+}
+
+/* ===============================
+   LOGO / TITRE
+================================ */
+.logo {
+    -fx-text-fill: #fef2f2;
+    -fx-font-size: 32px;
+    -fx-font-weight: 800;
+}
+
+/* ===============================
+   MENU
+================================ */
+.menu {
+    -fx-spacing: 20;
+}
+
+/* ===============================
+   MENU ITEMS
+================================ */
+.menu-item {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 28;
+    -fx-padding: 26 30;
+    -fx-min-height: 82;
+    -fx-background-radius: 22;
+    -fx-cursor: hand;
+}
+
+/* TEXTE + ICÔNE */
+.menu-item Label {
+    -fx-text-fill: #fee2e2;
+    -fx-font-size: 22px;
+    -fx-font-weight: 600;
+}
+
+/* HOVER */
+.menu-item:hover {
+    -fx-background-color: #991b1b;
+}
+
+/* ACTIF */
+.menu-item.active {
+    -fx-background-color: linear-gradient(
+        to right,
+        #dc2626,
+        #b91c1c
+    );
+}
+
+.menu-item.active Label {
+    -fx-text-fill: white;
+}
+
+/* ===============================
+   CONTENU CENTRAL
+================================ */
+.content {
+    -fx-background-color: #fef2f2;
+    -fx-padding: 40;
+}

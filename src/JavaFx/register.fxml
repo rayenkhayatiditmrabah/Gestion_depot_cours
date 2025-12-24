@@ -6,7 +6,7 @@
 
 <GridPane xmlns="http://javafx.com/javafx/8" 
           xmlns:fx="http://javafx.com/fxml/1"
-          fx:controller="controllers.RegisterEtudiantController"
+          fx:controller="Controllers.Register.RegisterEtudiantController"
           alignment="CENTER" hgap="15" vgap="12">
 
     <padding>
@@ -35,7 +35,7 @@
 
     <Button text="S'inscrire"
             fx:id="btnRegister"
-            onAction="#handleRegister"
+            onAction="#onRegister"
             GridPane.rowIndex="5" GridPane.columnIndex="1"
             GridPane.halignment="CENTER"/>
 </GridPane>

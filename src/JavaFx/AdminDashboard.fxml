@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane fx:controller="Controllers.Acceuil.AdminDashboardController"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            prefWidth="1200" prefHeight="700"
+            stylesheets="@style/dashboardadmin.css">
+
+    <!-- SIDEBAR ADMIN -->
+    <left>
+        <VBox fx:id="adminMenu"
+              styleClass="admin-sidebar"
+              prefWidth="420" minWidth="420" maxWidth="420">
+
+            <Label text="🛠️ Admin Dashboard" styleClass="admin-logo"/>
+
+            <VBox styleClass="admin-menu">
+
+                <HBox styleClass="admin-menu-item" onMouseClicked="#showUtilisateurs">
+                    <Label text="👤"/>
+                    <Label text="Gestion des utilisateurs"/>
+                </HBox>
+
+                <HBox styleClass="admin-menu-item" onMouseClicked="#showMatieres">
+                    <Label text="📘"/>
+                    <Label text="Gestion des matières"/>
+                </HBox>
+
+                <HBox styleClass="admin-menu-item" onMouseClicked="#showCours">
+                    <Label text="📚"/>
+                    <Label text="Gestion des cours"/>
+                </HBox>
+
+                <HBox styleClass="admin-menu-item" onMouseClicked="#showEspacesRemise">
+                    <Label text="📤"/>
+                    <Label text="Espaces de remise"/>
+                </HBox>
+
+                <HBox styleClass="admin-menu-item" onMouseClicked="#showMessages">
+                    <Label text="💬"/>
+                    <Label text="Messages"/>
+                </HBox>
+
+                <HBox styleClass="admin-menu-item" onMouseClicked="#logout">
+                    <Label text="🚪"/>
+                    <Label text="Déconnexion"/>
+                </HBox>
+
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- CONTENU CENTRAL -->
+    <center>
+        <StackPane fx:id="contentPane" styleClass="admin-content"/>
+    </center>
+
+</BorderPane>

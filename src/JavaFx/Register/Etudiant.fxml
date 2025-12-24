@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controllers.RegisterEtudiantController"
+      spacing="10" padding="15">
+
+    <Label text="Inscription Étudiant" style="-fx-font-size: 20;" />
+
+    <TextField fx:id="txtFirstName" promptText="Prénom" />
+    <TextField fx:id="txtLastName" promptText="Nom" />
+    <TextField fx:id="txtEmail" promptText="Email" />
+    <PasswordField fx:id="txtPassword" promptText="Mot de passe" />
+
+    <TextField fx:id="txtNiveau" promptText="Niveau" />
+    <DatePicker fx:id="dateInscription" promptText="Date d’inscription" />
+
+    <Button text="Enregistrer" onAction="#handleRegister" />
+
+</VBox>

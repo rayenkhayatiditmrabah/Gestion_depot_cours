@@ -1,54 +1,43 @@
 package Entities;
 
-import java.util.Date;
 
 public class Enseignant extends Utilisateur{
-	private Long IdEnseignant;
-	private String Matiere;
-	private Date DateNaiss;
+	 private Long idEnseignant;
+	    private String specialite;
+	    private String departement;
+	    private int experience;
 
-	
-	public Enseignant(Long id, String FirstName, String LastName, String Email, String Password, String Role, Boolean Actif,
-            Long IdEnseigant, String Matiere, Date DateNaiss ) {
-		super(id,FirstName,LastName,Email,Password,Actif);
-        super.setRole("Etudiant");
-		this.IdEnseignant=IdEnseigant;
-		this.Matiere=Matiere;
-		this.DateNaiss=DateNaiss;
-		
-	}
+	 
 
+	    public Enseignant(Long id, String firstName, String lastName, String email, String password, Boolean actif,
+                Long idEnseignant, String specialite, String departement, int experience) {
+ super(id, firstName, lastName, email, password, actif); // Appelle le constructeur actuel
+ super.setRole("Enseignant"); // Définit le rôle après
+ this.idEnseignant = idEnseignant;
+ this.specialite = specialite;
+ this.departement = departement;
+ this.experience = experience;
+}
+	    public Enseignant(Long idEnseignant, String firstName, String lastName) {
+	        super(null, firstName, lastName, null, null, null); // id, email, password, actif = null
+	        this.idEnseignant = idEnseignant;
+	        super.setRole("Enseignant");
+	        this.specialite = "";
+	        this.departement = "";
+	        this.experience = 0;
+	    }
 
-	public Long getIdEnseignant() {
-		return IdEnseignant;
-	}
-
-
-	public void setIdEnseignant(Long idEnseignant) {
-		IdEnseignant = idEnseignant;
-	}
-
-
-	public String getMatiere() {
-		return Matiere;
-	}
-
-
-	public void setMatiere(String matiere) {
-		Matiere = matiere;
-	}
-
-
-	public Date getDateNaiss() {
-		return DateNaiss;
-	}
-
-
-	public void setDateNaiss(Date dateNaiss) {
-		DateNaiss = dateNaiss;
-	}
-	public void a() {
-		
-	}
-
+	    // Getters et Setters
+	    public Long getIdEnseignant() { return idEnseignant; }
+	    public void setIdEnseignant(Long idEnseignant) { this.idEnseignant = idEnseignant; }
+	    public String getSpecialite() { return specialite; }
+	    public void setSpecialite(String specialite) { this.specialite = specialite; }
+	    public String getDepartement() { return departement; }
+	    public void setDepartement(String departement) { this.departement = departement; }
+	    public int getExperience() { return experience; }
+	    public void setExperience(int experience) { this.experience = experience; }
+	    @Override
+	    public String toString() {
+	        return getFirstName() + " " + getLastName();
+	    }
 }

@@ -9,7 +9,7 @@ public class Connexion {
     static final String USER = "root";
     static final String PASS = "";
     
-    public static Connection getConnecton() {
+    public static Connection getConnection() {
     	Connection conn = null;
         try {
             // Charger le driver 

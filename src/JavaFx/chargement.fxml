@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controllers.Register.RegisterEtudiantController"
+            fitToWidth="true">
+
+    <content>
+        <VBox maxHeight="-Infinity" maxWidth="-Infinity"
+              minHeight="-Infinity" minWidth="-Infinity"
+              prefWidth="364.0"
+              spacing="15" style="-fx-padding: 30;">
+            
+            <children>
+                <Label text="Inscription Étudiant" alignment="CENTER">
+                    <font>
+                        <Font size="23.0" />
+                    </font>
+                </Label>
+
+                <Label text="Nom" />
+                <TextField fx:id="nomField" promptText="Entrez votre nom" />
+
+                <Label text="Prénom" />
+                <TextField fx:id="prenomField" promptText="Entrez votre prénom" />
+
+                <Label text="Email" />
+                <TextField fx:id="emailField" promptText="Entrez votre email" />
+
+                <Label text="Mot de passe" />
+                <PasswordField fx:id="passwordField" promptText="Entrez votre mot de passe" />
+
+                <Label text="Confirmer mot de passe" />
+                <PasswordField fx:id="confirmPasswordField" promptText="Confirmez votre mot de passe" />
+                
+                 <Label text="Niveau" />
+                <TextField fx:id="niveauField" promptText="Niveau" />
+
+
+                <Label text="Date de naissance" />
+                <DatePicker fx:id="dateNaissancePicker" promptText="Sélectionnez la date" />
+
+                <Label fx:id="messageLabel" text="" />
+
+                <Button alignment="CENTER" contentDisplay="CENTER"
+                        mnemonicParsing="false" text="S'inscrire" onAction="#onRegister" 
+                        style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            </children>
+        </VBox>
+    </content>
+</ScrollPane>

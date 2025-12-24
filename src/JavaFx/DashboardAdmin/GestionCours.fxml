@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Acceuil.Admin.GestionCoursController" prefWidth="800" prefHeight="600">
+
+    <!-- Padding global -->
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <!-- TableView pour les cours -->
+    <TableView fx:id="tableCours" layoutX="20" layoutY="60" prefWidth="760" prefHeight="450">
+        <columns>
+            <TableColumn fx:id="colTitre" text="Titre" prefWidth="200"/>
+            <TableColumn fx:id="colType" text="Type" prefWidth="100"/>
+            <TableColumn fx:id="colFichier" text="Fichier" prefWidth="150"/>
+            <TableColumn fx:id="colDateCreation" text="Date Création" prefWidth="120"/>
+            <TableColumn fx:id="colDeadline" text="Deadline" prefWidth="120"/>
+            <TableColumn fx:id="colEnseignant" text="Enseignant" prefWidth="150"/>
+            <TableColumn fx:id="colMatiere" text="Matière" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+    <!-- Boutons -->
+    <Button text="Ajouter Cours" layoutX="20" layoutY="20" onAction="#handleAjouterCours"/>
+    <Button text="Supprimer Cours" layoutX="140" layoutY="20" onAction="#handleSupprimerCours"/>
+
+</AnchorPane>

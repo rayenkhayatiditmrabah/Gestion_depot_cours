@@ -1,4 +1,4 @@
-package Controllers;
+package Controllers.Login;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -79,7 +79,7 @@ public class LoginEtudiant {
         boolean isValid = false;
         
         try {
-            conn = Connexion.getConnecton();
+            conn = Connexion.getConnection();
             if (conn == null) {
                 showError("Erreur de connexion à la base de données");
                 return false;
@@ -104,14 +104,12 @@ public class LoginEtudiant {
             showError("Erreur de base de données. Veuillez réessayer.");
             e.printStackTrace();
         } finally {
-            // Fermeture sécurisée des ressources
             closeResources(rs, stmt, conn);
         }
         
         return isValid;
     }
     
-    // Méthode utilitaire pour fermer les ressources
     private void closeResources(ResultSet rs, PreparedStatement stmt, Connection conn) {
         try {
             if (rs != null) rs.close();

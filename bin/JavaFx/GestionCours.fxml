@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="Controllers.Acceuil.Enseignant.GestionCoursController"
+            prefWidth="800" prefHeight="600">
+
+    <children>
+
+        <!-- Formulaire ajout/modification cours -->
+        <VBox spacing="10" layoutX="20" layoutY="20">
+            <Label text="Gestion des cours" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+            <GridPane hgap="10" vgap="10">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="75"/>
+                </columnConstraints>
+
+                <Label text="Titre:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtTitre" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Fichier:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <HBox spacing="5" GridPane.rowIndex="1" GridPane.columnIndex="1">
+                    <children>
+                        <TextField fx:id="txtFichier" HBox.hgrow="ALWAYS"/>
+                        <Button text="Choisir" onAction="#choisirFichier"/>
+                    </children>
+                </HBox>
+
+                <Label text="Type:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbTypeCours" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Deadline:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <DatePicker fx:id="dpDeadline" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <HBox spacing="10">
+                <Button text="Ajouter" onAction="#ajouterCours"/>
+                <Button text="Modifier" onAction="#modifierCours"/>
+                <Button text="Supprimer" onAction="#supprimerCours"/>
+            </HBox>
+        </VBox>
+
+        <!-- TableView des cours -->
+        <TableView fx:id="tblCours" layoutX="20" layoutY="250" prefWidth="760" prefHeight="300">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colTitre" text="Titre" prefWidth="200"/>
+                <TableColumn fx:id="colFichier" text="Fichier" prefWidth="200"/>
+                <TableColumn fx:id="colType" text="Type" prefWidth="100"/>
+                <TableColumn fx:id="colDeadline" text="Deadline" prefWidth="100"/>
+            </columns>
+        </TableView>
+
+    </children>
+
+</AnchorPane>
